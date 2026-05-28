@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Hr.Data/Hr.Data.csproj" />
+  <Project Path="../Hr.Domain/Hr.Domain.csproj" />
+  <Project Path="../Hr.UI/Hr.UI.csproj" />
+</Solution>
